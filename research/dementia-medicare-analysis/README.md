@@ -20,8 +20,8 @@ I worked on the Schaeffer Center's United States Cost of Dementia research. I cl
 - Inpatient and skilled nursing costs dominated in both years. Carrier and Part D spending grew across most states by 2021.
 - California and New York spent 15 to 35% more on average, and some states differed by nearly 50%.
 
-## Research paper (in preparation)
-The group's findings are being written up as a paper, "The Dementia Cost Premium: Decomposing Medicare Spending Across Care Settings." Draft results from 2021 claims in eight states:
+## Research paper
+The group's findings are written up in "The Dementia Cost Premium: Decomposing Medicare Spending Across Care Settings." Results from 2021 claims in eight states:
 - About 87% of the dementia premium comes from inpatient hospital care (+$3,549) and skilled nursing facility care (+$3,171).
 - Part D spending is about $946 lower for people with dementia, offsetting roughly 12% of the premium.
 - The pattern points the same way in all eight states, though the premium ranges from $4,678 in Mississippi to $11,418 in New York.
@@ -35,6 +35,6 @@ Health policy · Medicare spending · dementia research · aging and healthcare 
 ## Files in this folder
 - Research poster (PDF)
 - Research presentation (PDF)
-- Research paper draft (PDF)
+- Research paper (PDF)
 
 [Back to the portfolio](../../README.md)
