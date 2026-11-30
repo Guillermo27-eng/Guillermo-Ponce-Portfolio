@@ -1,7 +1,7 @@
 # Guillermo Mauricio Castañeda-Ponce
 
 **Public policy and data analytics, built from the neighborhoods I'm trying to serve.**
-Bilingual (English/Spanish). First-generation. USC Price School of Public Policy, B.S. Public Policy & Data Analytics (Spring 2027) and Master of Public Administration (Fall 2027), earned together through the Progressive Degree Program.
+Bilingual (English/Spanish). First-generation. USC Price School of Public Policy, B.S. Public Policy & Data Analytics (Fall 2027) and Master of Public Administration (Fall 2027), earned together through the Progressive Degree Program.
 
 [LinkedIn](https://www.linkedin.com/in/guillermo-casta%C3%B1eda-00690b2b0) · [gmc70251@usc.edu](mailto:gmc70251@usc.edu) · Los Angeles, CA
 
@@ -31,6 +31,7 @@ I am still early in this. What I know is that the work lives in two places at on
 |---|---|---|---|
 | [Urban Resilience Index](research/urban-resilience-index) | USC Public Exchange, Baldwin Hills & Urban Watersheds Conservancy | Evaluated a GIS tool meant to guide $700M in Prop 4 climate funding across South LA | ArcGIS Pro, scoring rubric, Excel |
 | [Dementia Medicare Analysis](research/dementia-medicare-analysis) | USC Schaeffer Center | Compared a decade of Medicare spending on patients with and without dementia across 8 states | Stata, Excel |
+| [Affordable Housing and Rent Burden in LA](research/la-housing-rent-burden) | USC Price School, PPD 430 Urban Informatics (group project) | Joined LA's affordable housing sites to census tracts and tested how tract rent burden relates to income, renter share, and affordable units | Python, pandas, geopandas, statsmodels, Census API |
 | [Poverty to Gang Involvement](policy-analysis/gang-trauma-policy) | USC Suzanne Dworak-Peck School of Social Work (SOWK 350) | Led a three-level policy analysis with cost-benefit estimates for LA County youth | Policy analysis, cost-benefit analysis |
 | [Lee Andrews Group](professional-experience/lee-andrews-group) | Strategic communications firm | Designed and built the LAG Project Hub, a firm-wide operations system in Airtable, then extended it with an RFP finder, outreach trackers and survey dashboards | Airtable, Google Analytics, Google Gemini, SerpAPI |
 | [Donor CRM for IACS](professional-experience/iacs-donor-crm) | USC Institute for Advanced Catholic Studies (freelance) | Designed and built an AI-augmented Airtable donor CRM with an 8-step engagement sequence and 39 automated workflows, then trained the team to run it | Airtable, workflow automation |
@@ -79,6 +80,25 @@ I am still early in this. What I know is that the work lives in two places at on
 - CA and NY spent 15 to 35% more on average, and some states differed by nearly 50%.
 
 `Stata` `Excel` `Medicare Claims Analysis` `Health Policy` `Data Visualization` `Quantitative Research`
+
+---
+
+### Is Affordable Housing Where the Rent Burden Is?
+*USC Price School, PPD 430 Urban Informatics, group project · [Project folder](research/la-housing-rent-burden)*
+
+**The question.** Where does the City of Los Angeles build affordable housing, and do those neighborhoods look different on rent burden?
+
+**What I did.** I cleaned the Los Angeles Housing Department's list of affordable housing projects (615 sites, 34,059 units), joined each site to a census tract in geopandas, pulled rent burden, income, and renter share from the Census API, and wrote the regression code. My teammates wrote the model setup and discussion and interpreted the results.
+
+| Stage | Tool | Output |
+|---|---|---|
+| Clean and join | pandas, geopandas | Affordable units and sites counted per census tract |
+| Census data | Census Bureau API | Rent burden, income, and renter share for 1,091 tracts |
+| Model | statsmodels | Multiple regression of rent burden on income, renter share, and affordable units |
+
+**Result.** Tracts with higher income and a higher renter share had a lower rent-burdened share. The number of affordable units in a tract was not significantly related to rent burden, and the model explained only about 13% of the variation, so most of what drives rent burden sits outside it.
+
+`Python` `geopandas` `Spatial Analysis` `Regression` `Affordable Housing` `Census API`
 
 ---
 
