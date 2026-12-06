@@ -103,6 +103,25 @@ I am still early in this. What I know is that the work lives in two places at on
 
 ---
 
+### Customer Retention and Growth Strategy: Graduate Case Competition World Cup
+*Adobe-presented case competition, USC Graduate Track · Top 15 finalist among 60+ teams · [Project folder](case-competitions/graduate-case-competition-world-cup)*
+
+**The question.** A direct-to-consumer apparel and home brand was spending more to win each new customer, with blended acquisition cost up 29% in two years and a 90-day repeat purchase rate of 24% against a 30 to 35% benchmark. How should it grow within a fixed $120M marketing budget?
+
+**What I did.** On a team of four, I built the customer analysis. Using Adobe Customer Journey Analytics, I traced where customers drop out of the purchase funnel and compared repeat rates across marketing channels and product categories.
+
+| Finding | What it showed |
+|---|---|
+| Funnel | 69% of product viewers leave before adding to cart, and 77% of carts never convert |
+| Channel | Paid-acquired buyers repeat at 9 to 11%, less than half the roughly 23% of organic and retargeting buyers |
+| Product | Cashmere buyers repeat about 12 points below home buyers, even in high-repeat channels |
+
+**Result.** Our recommendation was an 18-month plan: start with precision retargeting, make personalized retention the primary growth lever, then reallocate spend to what testing proves. The targets were a 90-day repeat rate above 30% and acquisition cost at or below $55.80, with no increase to the budget. The team finished in the top 15 of more than 60 teams.
+
+`Adobe Customer Journey Analytics` `Funnel Analysis` `Cohort Analysis` `Marketing Analytics` `Growth Strategy`
+
+---
+
 ### From Poverty to Gang Involvement
 *USC Suzanne Dworak-Peck School of Social Work, SOWK 350 · [Project folder](policy-analysis/gang-trauma-policy)*
 
