@@ -1,6 +1,6 @@
 # Lee Andrews Group
 
-*Strategic Communications Intern · Los Angeles, California*
+*Strategic Communications and Management Intern · Los Angeles, California*
 
 Lee Andrews Group (LAG) is a public affairs and strategic communications firm that supports infrastructure, transportation, housing, and community engagement work across Los Angeles County. Clients include transit agencies, engineering firms, affordable housing developers, healthcare providers, and local governments.
 

@@ -146,7 +146,7 @@ Historic structural inequalities → intergenerational trauma → institutional 
 ## Professional experience
 
 ### Lee Andrews Group
-**Strategic Communications Intern** · [Full case study](professional-experience/lee-andrews-group)
+**Strategic Communications and Management Intern** · [Full case study](professional-experience/lee-andrews-group)
 
 A public affairs firm managing 50+ client proposals across LA County kept its work in emails, scattered documents, and individual memory. Before building anything, I surveyed the whole firm about how work actually moved, and every person responded. The answers shaped what I built.
 
