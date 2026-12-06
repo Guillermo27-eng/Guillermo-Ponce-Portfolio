@@ -31,7 +31,7 @@ I am still early in this. What I know is that the work lives in two places at on
 |---|---|---|---|
 | [Urban Resilience Index](research/urban-resilience-index) | USC Public Exchange, Baldwin Hills & Urban Watersheds Conservancy | Evaluated a GIS tool meant to guide $700M in Prop 4 climate funding across South LA | ArcGIS Pro, scoring rubric, Excel |
 | [Dementia Medicare Analysis](research/dementia-medicare-analysis) | USC Schaeffer Center | Compared a decade of Medicare spending on patients with and without dementia across 8 states | Stata, Excel |
-| [Affordable Housing and Rent Burden in LA](research/la-housing-rent-burden) | USC Price School, PPD 430 Urban Informatics (group project) | Joined LA's affordable housing sites to census tracts and tested how tract rent burden relates to income, renter share, and affordable units | Python, pandas, geopandas, statsmodels, Census API |
+| [Affordable Housing and Rent Burden in LA](research/la-housing-rent-burden) | USC Price School, PPD 430 Urban Informatics (research project) | Pulled tract-level rent burden, income, and housing data from the Census API, joined it to LA's affordable housing sites, and tested where the City builds | Census API, Python, pandas, geopandas, statsmodels |
 | [Poverty to Gang Involvement](policy-analysis/gang-trauma-policy) | USC Suzanne Dworak-Peck School of Social Work (SOWK 350) | Led a three-level policy analysis with cost-benefit estimates for LA County youth | Policy analysis, cost-benefit analysis |
 | [Lee Andrews Group](professional-experience/lee-andrews-group) | Strategic communications firm | Designed and built the LAG Project Hub, a firm-wide operations system in Airtable, then extended it with an RFP finder, outreach trackers and survey dashboards | Airtable, Google Analytics, Google Gemini, SerpAPI |
 | [Donor CRM for IACS](professional-experience/iacs-donor-crm) | USC Institute for Advanced Catholic Studies (freelance) | Designed and built an AI-augmented Airtable donor CRM with an 8-step engagement sequence and 39 automated workflows, then trained the team to run it | Airtable, workflow automation |
@@ -84,21 +84,21 @@ I am still early in this. What I know is that the work lives in two places at on
 ---
 
 ### Is Affordable Housing Where the Rent Burden Is?
-*USC Price School, PPD 430 Urban Informatics, group project · [Project folder](research/la-housing-rent-burden)*
+*USC Price School, PPD 430 Urban Informatics, research project · [Project folder](research/la-housing-rent-burden)*
 
 **The question.** Where does the City of Los Angeles build affordable housing, and do those neighborhoods look different on rent burden?
 
-**What I did.** I cleaned the Los Angeles Housing Department's list of affordable housing projects (615 sites, 34,059 units), joined each site to a census tract in geopandas, pulled rent burden, income, and renter share from the Census API, and wrote the regression code. My teammates wrote the model setup and discussion and interpreted the results.
+**What I did.** I cleaned the Los Angeles Housing Department's list of affordable housing projects (615 sites, 34,059 units), joined each site to a census tract in geopandas, pulled rent burden, income, renter share, rent, and home value for every City tract from the Census Bureau API, and modeled both what predicts rent burden and which tracts get a site.
 
 | Stage | Tool | Output |
 |---|---|---|
 | Clean and join | pandas, geopandas | Affordable units and sites counted per census tract |
-| Census data | Census Bureau API | Rent burden, income, and renter share for 1,091 tracts |
+| Census data | Census Bureau API, requests | Rent burden, income, renter share, rent, and home value pulled by tract from the ACS 5-year API (1,121 City tracts) |
 | Model | statsmodels | Multiple regression of rent burden on income, renter share, and affordable units |
 
 **Result.** Tracts with higher income and a higher renter share had a lower rent-burdened share. The number of affordable units in a tract was not significantly related to rent burden, and the model explained only about 13% of the variation, so most of what drives rent burden sits outside it.
 
-`Python` `geopandas` `Spatial Analysis` `Regression` `Affordable Housing` `Census API`
+`Census API` `Python` `geopandas` `Spatial Analysis` `Regression` `Affordable Housing`
 
 ---
 
