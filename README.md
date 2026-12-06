@@ -15,7 +15,7 @@ Dolores Mission is a Jesuit parish, and its history explains a lot about how I t
 
 He calls it radical kinship: you do not fix people from a distance, you stand with them. The Jesuits have a name for the same idea, *cura personalis*, care for the whole person. I did not read either one in a book. I grew up inside it. Where I am from, we were on the wrong side of a lot of statistics, and the people who studied us rarely lived anywhere near us. Father Greg's answer was never to study us harder. It was to show up and stay.
 
-That is the thread through everything I have done since. I worked as the community organizing lead at LA Voice, leading engagement for the Home Is Sacred campaign on housing and tenant rights in East Los Angeles and Boyle Heights. I spent a year at East Los Angeles College, then transferred to USC, where I am earning a Bachelor of Science in Public Policy & Data Analytics and a Master of Public Administration at the same time. I wanted the data skills and the community work to grow together, not one after the other.
+That is the thread through everything I have done since. I worked as a community organizer at LA Voice, leading engagement for the Home Is Sacred campaign on housing and tenant rights in East Los Angeles and Boyle Heights. I spent a year at East Los Angeles College, then transferred to USC, where I am earning a Bachelor of Science in Public Policy & Data Analytics and a Master of Public Administration at the same time. I wanted the data skills and the community work to grow together, not one after the other.
 
 So far that has meant building GIS frameworks that informed $700M in climate investment decisions for South LA, modeling a decade of Medicare spending at the USC Schaeffer Center, and building the systems behind communications work for some of the most visible public agencies in Los Angeles.
 
@@ -175,7 +175,7 @@ The institute tracked donors informally, so follow-up depended on memory. I audi
 ---
 
 ### LA Voice
-**Community Organizing Lead** · Aug 2022 to Jul 2024
+**Community Organizer** · Aug 2022 to Jul 2024
 
 Led community engagement for the Home Is Sacred campaign on housing and tenant rights in East Los Angeles and Boyle Heights.
 
@@ -183,7 +183,36 @@ Led community engagement for the Home Is Sacred campaign on housing and tenant r
 
 ## Leadership
 
-- **Advanced Degree Consulting Club (USC):** Vice President.
+**Vice President, USC Latino Alumni Association Scholars Committee** · Sep 2026 to present
+- Voted in by the committee's 50+ scholars
+- Helps run scholar mixers, board-member sessions where scholars hear the journeys of the people behind the scholarship, and alumni visits to USC that show scholars the scholarship is a family
+- Pushing the committee toward weekly scholar-led social media posts
+
+**Vice President, Advanced Degree Consulting Club (USC)** · 2026 to present
+- Sets the club's strategy and leads the officer team, building a consulting pipeline for PhD, master's, and non-MBA students who are often overlooked in recruiting
+- Leads outreach to top consulting firms and hosts coffee chats and office visits, including at EY
+- Planned the Fall Mixer and is building a Consulting 101 deck for members
+- The club grew from 50 to 300 members over the year
+
+**Team Lead, Graduate Case Competition World Cup (USC)** · 2026
+- Led USC's application and now leads a four-person team of a public policy student and three biomedical engineering PhD candidates
+- Selected as one of 50 teams worldwide and advanced as a finalist in the Graduate Track
+
+**Captain, USC Chess Club Intramural Team** · Sep 2025 to present
+- Lead 20+ players through basketball, volleyball, football, and soccer seasons
+- Helped win two back-to-back intramural flag football championships while keeping the team open to everyone
+
+**Governing Board Representative, Norman Topping Student Aid Fund (USC)** · Sep to Dec 2025
+- Elected by 150+ Topping Scholars in a race against five other candidates
+- Led the rewrite of the mission statement on the Topping websites and re-evaluated the selection criteria for scholarship applicants and interviews
+
+**Director of Finance, Advanced Degree Consulting Club (USC)** · 2024 to 2025
+- Managed a $5K budget across 10+ events, including recruitment workshops, case studies, a speaker series, and networking events
+- Led funding proposals, event permits, and gifts for professors, and helped organize panels with professionals from EY, McKinsey, and BCG
+
+**Director of Education Policy, AdvocaSC (USC)** · Sep 2024 to May 2025
+- Worked with the executive board and 80+ general members on how to navigate housing policy in Los Angeles
+- Researched and presented a breakdown of six California housing laws, including SB 35, SB 9, and AB 2097
 
 ---
 
