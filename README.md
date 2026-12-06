@@ -13,7 +13,7 @@ I'm a USC Public Policy & Data Analytics and MPA student who builds the systems 
 
 Earlier, I evaluated the GIS tool meant to guide $700M in climate funding for South LA, modeled a decade of Medicare spending at the USC Schaeffer Center, and organized tenants at LA Voice.
 
-I grew up in South Central Los Angeles and Boyle Heights, shaped by a Jesuit idea called *cura personalis*, care for the whole person. It's why I build things people actually use. I'm headed into change management and strategy, and I'll join Lee Andrews Group as a Strategy Associate after graduation.
+I grew up in South Central Los Angeles and Boyle Heights, shaped by a Jesuit idea called *cura personalis*, care for the whole person. It's why I build things people actually use. I'm headed into change management and strategy.
 
 **Focus areas:** Change Management · Systems Design · Data Analytics · Public Policy · GIS Mapping · Strategic Communications
 
