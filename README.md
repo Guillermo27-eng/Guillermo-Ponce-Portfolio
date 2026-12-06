@@ -214,9 +214,9 @@ Led community engagement for the Home Is Sacred campaign on housing and tenant r
 - Planned the Fall Mixer and is building a Consulting 101 deck for members
 - The club grew from 50 to 300 members over the year
 
-**Captain, USC Chess Club Intramural Team** · Sep 2025 to present
-- Lead 20+ players through basketball, volleyball, football, and soccer seasons
-- Helped win two back-to-back intramural flag football championships while keeping the team open to everyone
+**Captain, USC Chess Club (Intramural Sports)** · Sep 2025 to present
+- Lead 20+ players representing the USC Chess Club in basketball, volleyball, football, and soccer intramural seasons
+- Helped win two back-to-back intramural flag football championships for the Chess Club while keeping the team open to everyone
 
 **Governing Board Representative, Norman Topping Student Aid Fund (USC)** · Sep to Dec 2025
 - Elected by 150+ Topping Scholars in a race against five other candidates
