@@ -195,10 +195,6 @@ Led community engagement for the Home Is Sacred campaign on housing and tenant r
 - Planned the Fall Mixer and is building a Consulting 101 deck for members
 - The club grew from 50 to 300 members over the year
 
-**Team Lead, Graduate Case Competition World Cup (USC)** · 2026
-- Led USC's application and now leads a four-person team of a public policy student and three biomedical engineering PhD candidates
-- Selected as one of 50 teams worldwide and advanced as a finalist in the Graduate Track
-
 **Captain, USC Chess Club Intramural Team** · Sep 2025 to present
 - Lead 20+ players through basketball, volleyball, football, and soccer seasons
 - Helped win two back-to-back intramural flag football championships while keeping the team open to everyone
