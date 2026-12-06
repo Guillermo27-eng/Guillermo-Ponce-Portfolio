@@ -35,6 +35,18 @@ Three scheduled automations a day (morning, midday, and evening) run a script th
 ### 3. Performance analytics
 A reporting system that compares billable hours from timesheet reports against each person's billable goal. It helps decide who should take on more project work and how to use each client's monthly budget fully without going over.
 
+### 4. A stakeholder outreach CRM for a nonprofit client
+A mental health nonprofit that LAG supports needed a way to run outreach to hundreds of stakeholders and keep track of who had been contacted. I wrote the build proposal the client works from, then built a working prototype in Airtable, in a copy of their base so the original stayed untouched.
+
+| Piece | What it does |
+|---|---|
+| Data model | Organizations, contacts, and interactions restructured around the nonprofit's stakeholder types, with grouped views for each type and 586+ stakeholders loaded |
+| Automations | Five automations, including AI-personalized outreach drafts, owner assignment to whoever reaches out to a contact first, 60-day alerts for lapsed contacts, and branded HTML email sends through Outlook |
+| AI layer | AI only personalizes outreach emails from plain-language notes of past interactions. Prompt guardrails block invented facts, invented past conversations, and event details, dates, or links, so the approved template language stays fixed and every email stays client-approved |
+| Safety checks | A demo mode and a send check field so nothing goes out until the team is ready |
+
+The prototype was tested with demo data before the client's outreach team picked it up.
+
 ## Client work in Airtable and beyond
 - **Affordable housing outreach project:** maintain the project's Airtable base for stakeholder outreach, committee coordination, and survey tracking. Built survey dashboard pages, a flyer drop-off location table, a merged outreach calendar, and a projection model for survey response rates that used real field data.
 - **Community health screening outreach:** built an outreach database of 167 locations across 16 site categories for events in three Los Angeles neighborhoods, and planned routes and email outreach to community organizations and churches.
@@ -46,7 +58,7 @@ A reporting system that compares billable hours from timesheet reports against e
 About a 90% improvement in operational efficiency by cutting back-and-forth communication and giving leadership a live view of client work for the first time.
 
 ## Tools
-Airtable (tables, forms, interfaces, automations, scripting) · SerpAPI · Google Analytics · Google Gemini · Excel · Microsoft Teams · Constant Contact · Google My Maps
+Airtable (tables, forms, interfaces, automations, scripting) · AI prompt design · HTML email · SerpAPI · Google Analytics · Google Gemini · Excel · Microsoft Teams · Constant Contact · Google My Maps
 
 ## Focus areas
 Strategic communications · public sector consulting · operational systems · workflow automation · community engagement · data reporting
