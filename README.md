@@ -1,7 +1,7 @@
 # Guillermo Mauricio Castañeda-Ponce
 
 **Data, systems, and change management.**
-Bilingual (English/Spanish). First-generation. USC Price School of Public Policy, B.S. Public Policy & Data Analytics (Fall 2027) and Master of Public Administration (Fall 2027), earned together through the Progressive Degree Program.
+Bilingual (English/Spanish). First-generation. USC Price School of Public Policy, B.S. Public Policy & Data Analytics (Fall 2027) and Master of Public Administration (Fall 2027).
 
 [LinkedIn](https://www.linkedin.com/in/guillermo-c-00690b2b0/) · [gmc70251@usc.edu](mailto:gmc70251@usc.edu) · Los Angeles, CA
 
